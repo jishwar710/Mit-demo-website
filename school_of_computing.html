@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School of Computing</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    header {
+        background-color: #9A1C3C;
+        color: #FFFFFF;
+        padding: 10px 60px; 
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: sticky; 
+        top: 0;
+        z-index: 10;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    .logo {
+        font-size: 0; 
+        line-height: 0;
+        letter-spacing: 0;
+    }
+    
+    .logo img {
+        height: 40px; 
+        vertical-align: middle;
+    }
+     nav a {
+        color: #FFFFFF;
+        text-decoration: none;
+        margin-left: 30px;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+    nav a:hover {
+        color: #D40026;
+    }
+
+    nav a.cta {
+        background: #D40026;
+        padding: 10px 20px;
+        border-radius: 4px;
+        font-weight: 600;
+        color: #FFFFFF;
+        transition: background 0.3s, box-shadow 0.3s;
+    }
+
+    nav a.cta:hover {
+        background: #FFFFFF;
+        color: #9A1C3C;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 4rem auto;
+      padding: 0 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      padding-left: 12px;
+      margin-bottom: 1.5rem;
+      font-weight: 600;
+    }
+    .headings{
+        color:white;
+        background-color: #9A1C3C;
+        border-radius: 16px;
+        text-align: center;
+    }
+    .about {
+      background-color: #9A1C3C;
+      border-radius: 16px;
+      padding: 2.5rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      color:white;
+    }
+
+   .programs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-between;
+}
+
+
+    .program {
+      background: #9A1C3C;
+      color:white;
+      border-radius: 12px;
+      text-align: center;
+      padding: 1.5rem;
+      font-weight: 500;
+      font-size: 1.05rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .program:hover {
+      transform: translateY(-5px);
+    }
+
+    .companies {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 2.5rem;
+      margin-top: 2rem;
+    }
+
+    .companies img {
+      width: 120px;
+      height: auto;
+      opacity: 0.9;
+      transition: all 0.3s ease;
+    }
+
+    .companies img:hover {
+      filter: none;
+      opacity: 1;
+      transform: scale(1.05);
+    }
+    .program-mca{
+        width:1000px;
+    }
+        footer {
+            background-color: #212121;
+            color: #FFFFFF;
+            padding: 50px 60px 20px;
+            font-size: 14px;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+            padding: 10px 20px;
+        }
+
+        .footer-section h4 {
+            color: #D40026;
+            margin-bottom: 20px;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .footer-section a {
+            color: #F7F7F7;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            font-size: 15px;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #D40026;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #757575;
+        }
+  </style>
+</head>
+<body>
+ <header>
+        <div class="logo"><img src="mitvpu_logo.jpeg" alt="MIT Logo"></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">About</a>
+            <a href="departments.html">Departments</a>
+            <a href="#">Contact</a>
+            <a href="#" class="cta">Apply Now</a>
+        </nav>
+    </header>
+    <section class="headings">
+   <h1>School of Computing</h1>
+  </section>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>
+      The <strong>School of Computing</strong> is dedicated to excellence in teaching and research in the field of Computer Science and Engineering. 
+      We prepare students for global challenges through an integrated approach that combines innovation, creativity, and technology.
+    </p>
+  </section>
+
+  <section>
+    <h2>Undergraduate Programs</h2>
+    <div class="programs">
+      <div class="program">B.Tech (CSE)</div>
+      <div class="program">B.Tech (AI & CS)</div>
+      <div class="program">B.Tech (IT)</div>
+      <div class="program">B.Tech (ECE)</div>
+      <div class="program">BCA</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Postgraduate Program</h2>
+    <div class="programs">
+      <div class="program program-mca">MCA</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Our Recruiters</h2>
+    <marquee direction="right">
+    <div class="companies">
+      <img src="https://static.vecteezy.com/system/resources/previews/027/127/473/non_2x/microsoft-logo-microsoft-icon-transparent-free-png.png" alt="Microsoft" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/768px-Google_%22G%22_logo.svg.png" alt="Google" />
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDJ2F-DtFs0d6ahOf4NyOGqnkL0W1nT9prIQ&s" alt="Infosys" />
+      <img src="https://1000logos.net/wp-content/uploads/2016/10/Amazon-logo-meaning.jpg" alt="Amazon" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Walmart_logo_%282008%29.svg/2560px-Walmart_logo_%282008%29.svg.png" alt="Wipro" />
+    </div>
+  </section>
+</marquee>
+   <marquee direction="left">
+    <div class="companies">
+      <img src="https://1000logos.net/wp-content/uploads/2017/02/Apple-Logosu.png" alt="Apple" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Meta-Logo.png/2560px-Meta-Logo.png" alt="Meta" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Uber_logo_2018.png" alt="Uber" />
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrjnKuK73OYE0UkQ-2I8Oaa5u8L7A1ukAILQ&s" alt="Ola" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Facebook_Logo_2023.png" alt="Facebook" />
+    </div>
+  </section>
+</marquee>
+ <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>MIT Vishwaprayag</h4>
+                <p>Empowering creativity, innovation, and excellence through education and design.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Departments</h4>
+                <a href="#">School of Computing</a>
+                <a href="#">School of Design</a>
+                <a href="#">School of Business</a>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#">Admissions</a>
+                <a href="#">Faculty</a>
+                <a href="#">Research</a>
+                <a href="#">Campus Life</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 MIT Vishwaprayag. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
